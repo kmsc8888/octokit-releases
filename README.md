@@ -1,4 +1,4 @@
-# OctoKit Releases & Update Metadata
+﻿# OctoKit Releases & Update Metadata
 
 This repository hosts **compiled release assets, checksums, and signed update manifests only**.
 Source code is intentionally excluded from this repository.
