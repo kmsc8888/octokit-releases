@@ -1,0 +1,17 @@
+{
+    "product":  "OctoKit",
+    "channel":  "stable",
+    "architecture":  "x64",
+    "version":  "1.0.0",
+    "buildNumber":  100,
+    "minOS":  "10.0.17763",
+    "minUpdater":  "1.0.0",
+    "expiresUtc":  "2027-06-17T16:11:37.1817085Z",
+    "rolloutPercent":  100,
+    "notesKo":  "OctoKit 1.0.0 정식 릴리스 — 22개 파일 변환·압축·PDF·리네이머 도구 및 안전한 자동 업데이트 지원",
+    "packagePath":  "releases/download/v1.0.0/OctoKit-1.0.0-x64.msi",
+    "length":  12902400,
+    "sha256":  "66db6625f622104c6e8abb8ff497ca12b7481497cdb2a300e9a80499c70c1a0c",
+    "signerPolicyId":  "octokit-release-v1",
+    "signatureBase64":  "sOzZBHx5sbvTvmhXHdwXhxiNp12NdUhd0sRnz1wn+Ry7LBHuCT9gjO3f/F3hdaBga/uS9GN+8xMuJwfBgMpwfIzgaJg9nFbIq1c1Bb8RXBBKOj2Znu6BZ3TemeLBiVSfWCxuH8+RDVMFcKbXApNkE+SSCmDcBgdRc/qKN/DlhBrVra22YZ31sr06g/lhL4dKjY8YkV1ZLRiywJDJfW9lqz2vXLjKnel6USw7548EXc9FrfE9qc2iTxROm3BffT1hwMJdl0KzBbK35/6Id2bqRheC+ppwtMTINqrwN1ERTo0txT06BJTm8iJ/2vuXn2Ya2KFkX9Hht7gSDPC0r63jfg=="
+}
